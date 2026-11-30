@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "587408776439",
+    "project_id": "milk-basket-42267",
+    "storage_bucket": "milk-basket-42267.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587408776439:android:5dc451c73bf10daaab07f2",
+        "android_client_info": {
+          "package_name": "com.biraja.dairy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "587408776439-273ehbt1dstgko90k3rqal32odsi2o4g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.biraja.dairy",
+            "certificate_hash": "dc0ded631bd73a06cd26ae5886a5f871e16764d0"
+          }
+        },
+        {
+          "client_id": "587408776439-n769ui1tms7qv488i25q4u3l1062q2mb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.biraja.dairy",
+            "certificate_hash": "4a944cf8e7b0bf96075f61084b63baee326b7a2d"
+          }
+        },
+        {
+          "client_id": "587408776439-upmpsk1n91v5ppe85f9up3rsqmpourd5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.biraja.dairy",
+            "certificate_hash": "2fa6d526c9a94b905a1c79166b40c0eae8fdd1c4"
+          }
+        },
+        {
+          "client_id": "587408776439-mikrhcococpc4c8cap8cpqklj9q2kup6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDh091vKuh1lMx9QF5lPtb0mY-HRNixNu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "587408776439-mikrhcococpc4c8cap8cpqklj9q2kup6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
